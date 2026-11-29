@@ -1,0 +1,15 @@
+New
+
+- Search in a chat: find messages and jump straight to a hit, also in
+  encrypted chats (the search index is built in the background).
+- "Save images: Always" now applies even when the default switch is off.
+
+Improved
+
+- Smoother scrolling in large chats: older messages load earlier and in
+  bigger pages.
+- The media overview loads much faster.
+- Understandable error messages instead of technical text, and the row for
+  unsent messages is compact again.
+
+Signed with our own key. This APK is for arm64-v8a.

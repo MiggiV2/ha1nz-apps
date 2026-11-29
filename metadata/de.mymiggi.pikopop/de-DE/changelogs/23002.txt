@@ -1,0 +1,16 @@
+Neu
+
+- Suche im Chat: Nachrichten finden und direkt zum Treffer springen, auch in
+  verschlüsselten Chats (der Suchindex wird im Hintergrund aufgebaut).
+- „Bilder speichern: Immer“ greift jetzt auch, wenn der Standard-Schalter aus
+  ist.
+
+Besser
+
+- Flüssigeres Scrollen in großen Chats: ältere Nachrichten werden früher und
+  in größeren Seiten nachgeladen.
+- Die Medienübersicht lädt deutlich schneller.
+- Verständliche Fehlermeldungen statt technischer Texte, und die Zeile für
+  nicht gesendete Nachrichten ist wieder kompakt.
+
+Signiert mit unserem eigenen Schlüssel. Diese APK ist für arm64-v8a.
