@@ -1,0 +1,7 @@
+Besser
+
+- Sprachnachrichten aus Piko Pop lassen sich jetzt auch in Element im Browser
+  unter Firefox und LibreWolf abspielen, und sie sind rund ein Viertel kleiner.
+- Aktualisierte Bibliotheken, darunter das Matrix-SDK.
+
+Signiert mit unserem eigenen Schlüssel. Diese APK ist für arm64-v8a.

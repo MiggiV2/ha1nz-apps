@@ -1,0 +1,7 @@
+Improved
+
+- Voice messages from Piko Pop now also play in Element in the browser under
+  Firefox and LibreWolf, and they are about a quarter smaller.
+- Updated libraries, including the Matrix SDK.
+
+Signed with our own key. This APK is for arm64-v8a.
